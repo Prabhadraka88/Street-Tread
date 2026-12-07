@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STREETTREAD — Official Sneaker & Performance Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>
+    (function() {
+      const saved = localStorage.getItem("st_theme");
+      const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      const theme = saved || (prefersDark ? "dark" : "dark");
+      if (theme === "dark") {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
+</head>
+<body>
+  <div class="promo-bar">
+    <div class="promo-shimmer"></div>
+    <div class="promo-track" id="promoTrack">
+      <div class="promo-slide">
+        <span class="promo-pill">FREE SHIPPING</span>
+        <span class="promo-highlight">GRATIS ONGKIR SELURUH INDONESIA UNTUK PEMBELIAN MIN. RP 1.500.000</span>
+        <span class="promo-sep">—</span>
+        <span class="promo-auth"><span class="auth-dot"></span> 100% AUTHENTIC GUARANTEED</span>
+      </div>
+      <div class="promo-slide">
+        <span class="promo-pill">FREE SHIPPING</span>
+        <span class="promo-highlight">GRATIS ONGKIR SELURUH INDONESIA UNTUK PEMBELIAN MIN. RP 1.500.000</span>
+        <span class="promo-sep">—</span>
+        <span class="promo-auth"><span class="auth-dot"></span> 100% AUTHENTIC GUARANTEED</span>
+      </div>
+      <div class="promo-slide">
+        <span class="promo-pill">FREE SHIPPING</span>
+        <span class="promo-highlight">GRATIS ONGKIR SELURUH INDONESIA UNTUK PEMBELIAN MIN. RP 1.500.000</span>
+        <span class="promo-sep">—</span>
+        <span class="promo-auth"><span class="auth-dot"></span> 100% AUTHENTIC GUARANTEED</span>
+      </div>
+      <div class="promo-slide">
+        <span class="promo-pill">FREE SHIPPING</span>
+        <span class="promo-highlight">GRATIS ONGKIR SELURUH INDONESIA UNTUK PEMBELIAN MIN. RP 1.500.000</span>
+        <span class="promo-sep">—</span>
+        <span class="promo-auth"><span class="auth-dot"></span> 100% AUTHENTIC GUARANTEED</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">STREET<span>TREAD</span></a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#catalog" data-filter-nav="all">Semua Koleksi</a>
+        <a href="#catalog" data-filter-nav="Running">Running</a>
+        <a href="#catalog" data-filter-nav="Basketball">Basketball</a>
+        <a href="#catalog" data-filter-nav="Lifestyle">Lifestyle</a>
+        <a href="#catalog" data-filter-nav="Outdoor">ACG / Trail</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="search-box">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="text" id="searchInput" placeholder="Cari Pegasus, Kobe, Vomero..." aria-label="Cari produk" />
+        </div>
+
+                <button class="icon-btn theme-toggle-btn" id="themeToggleBtn" aria-label="Ganti Mode Gelap / Terang" title="Mode Gelap / Terang">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button class="icon-btn" id="wishlistNavBtn" aria-label="Wishlist" title="Filter Wishlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="badge" id="wishlistCount">0</span>
+        </button>
+
+        <button class="icon-btn" id="cartNavBtn" aria-label="Keranjang Belanja" title="Keranjang">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="badge badge-accent" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section id="herro" class="hero hero-video-bg" data-section="herro">
+    <video class="hero-bg-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+      <source src="assets/videos/15665336_3840_2160_60fps.mp4" type="video/mp4" />
+    </video>
+    <div class="hero-bg-scrim"></div>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow anim-fade-up">NIKE PERFORMANCE & ARCHIVE 2024 – 2026</span>
+        <h1 class="anim-fade-up delay-1">ENGINEERED FOR SPEED. BUILT FOR THE STREET.</h1>
+        <p class="anim-fade-up delay-2">Koleksi terkurasi mulai dari responsivitas ZoomX pada Vomero 18 & Alphafly 3 hingga presisi lapangan Kobe 8 Protro dan Sabrina 3.</p>
+        <div class="hero-cta anim-fade-up delay-3">
+          <a href="#catalog" class="btn btn-primary btn-shine">Jelajahi 21 Katalog</a>
+          <button class="btn btn-outline" id="btnNewArrivals">Rilis Terbaru 2025–2026</button>
+        </div>
+        <div class="hero-stats anim-fade-up delay-4">
+          <div>
+            <strong class="counter" data-target="21">21</strong>
+            <span>Model Terkurasi</span>
+          </div>
+          <div>
+            <strong>100%</strong>
+            <span>Original BNIB</span>
+          </div>
+          <div>
+            <strong>24 Jam</strong>
+            <span>Pengiriman Express</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-showcase anim-float-in">
+        <div class="showcase-card">
+          <span class="showcase-tag pulse-tag">FEATURED RACE DAY</span>
+          <img src="assets/images/nike/nk-06-alphafly-3.png" alt="Nike Alphafly 3" id="heroProductImg" class="shoe-float" />
+          <div class="showcase-meta">
+            <div>
+              <h3>Nike Air Zoom Alphafly 3</h3>
+              <p>Carbon Flyplate • Dual Air Zoom Units</p>
+            </div>
+            <button class="btn btn-sm btn-primary btn-shine" onclick="openQuickView('nk-06')">Lihat Detail</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="trust-strip">
+    <div class="container trust-grid">
+      <div class="trust-item reveal">
+        <strong>Double-Box Packaging</strong>
+        <span>Pelindung ekstra menjaga keutuhan boks asli.</span>
+      </div>
+      <div class="trust-item reveal">
+        <strong>Tukar Ukuran 7 Hari</strong>
+        <span>Garansi penukaran size jika kurang pas di kaki.</span>
+      </div>
+      <div class="trust-item reveal">
+        <strong>Verifikasi Keaslian</strong>
+        <span>Lolos inspeksi SKU, jahitan, dan barcode resmi.</span>
+      </div>
+      <div class="trust-item reveal">
+        <strong>Order Cepat WhatsApp</strong>
+        <span>Konfirmasi stok & resi instan langsung ke admin.</span>
+      </div>
+    </div>
+  </section>
+
+  <main class="catalog-section" id="catalog">
+    <div class="container">
+      <div class="catalog-header">
+        <div>
+          <span class="eyebrow">KATALOG PRODUK</span>
+          <h2>KOLEKSI SEPATU NIKE</h2>
+        </div>
+
+        <div class="catalog-controls">
+          <div class="filter-pills" id="categoryFilters">
+            <button class="pill active" data-category="all">Semua (21)</button>
+            <button class="pill" data-category="Running">Running</button>
+            <button class="pill" data-category="Basketball">Basketball</button>
+            <button class="pill" data-category="Lifestyle">Lifestyle</button>
+            <button class="pill" data-category="Outdoor">Outdoor / ACG</button>
+          </div>
+
+          <div class="sort-wrapper">
+            <select id="sortSelect" aria-label="Urutkan produk">
+              <option value="featured">Urutkan: Unggulan</option>
+              <option value="newest">Terbaru (2025–2026)</option>
+              <option value="price-asc">Harga: Terendah ke Tertinggi</option>
+              <option value="price-desc">Harga: Tertinggi ke Terendah</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="active-filter-info" id="activeFilterInfo">
+        Menampilkan <strong id="resultCount">21</strong> produk
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+    </div>
+  </main>
+
+  <div class="modal-backdrop" id="quickViewModal" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+      <button class="modal-close" id="closeQuickView" aria-label="Tutup">&times;</button>
+      <div class="qv-grid" id="quickViewContent"></div>
+    </div>
+  </div>
+
+  <div class="drawer-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="drawer-header">
+      <h3>Keranjang Belanja</h3>
+      <button class="modal-close static" id="closeCartBtn">&times;</button>
+    </div>
+    <div class="drawer-body" id="cartItemsContainer"></div>
+    <div class="drawer-footer" id="cartFooter">
+      <div class="subtotal-row">
+        <span>Subtotal</span>
+        <strong id="cartSubtotal">Rp 0</strong>
+      </div>
+      <p class="shipping-note" id="shippingNote">Tambahkan item untuk gratis ongkir</p>
+      <button class="btn btn-primary btn-block btn-shine" id="openCheckoutBtn">Lanjut ke Checkout</button>
+    </div>
+  </aside>
+
+  <div class="modal-backdrop" id="checkoutModal" aria-hidden="true">
+    <div class="modal-dialog">
+      <button class="modal-close" id="closeCheckoutBtn">&times;</button>
+      <div class="checkout-box">
+        <span class="eyebrow">KONFIRMASI PESANAN</span>
+        <h3>Checkout via WhatsApp</h3>
+        <p class="muted">Isi data pengiriman di bawah ini untuk membuat format pesanan otomatis.</p>
+        <form id="checkoutForm">
+          <div class="form-group">
+            <label for="custName">Nama Lengkap</label>
+            <input type="text" id="custName" required placeholder="Contoh: Lukman Nul Hakim" />
+          </div>
+          <div class="form-group">
+            <label for="custPhone">Nomor WhatsApp</label>
+            <input type="tel" id="custPhone" required placeholder="0812xxxxxxxx" />
+          </div>
+          <div class="form-group">
+            <label for="custAddress">Alamat Lengkap & Kota</label>
+            <textarea id="custAddress" rows="3" required placeholder="Jalan, Kecamatan, Kota, Kode Pos"></textarea>
+          </div>
+          <div class="form-group">
+            <label for="custPayment">Metode Pembayaran</label>
+            <select id="custPayment">
+              <option value="Transfer Bank (BCA / Mandiri)">Transfer Bank (BCA / Mandiri)</option>
+              <option value="QRIS Instan">QRIS Instan</option>
+              <option value="Virtual Account">Virtual Account</option>
+            </select>
+          </div>
+          <div class="order-summary-mini" id="checkoutSummaryMini"></div>
+          <button type="submit" class="btn btn-primary btn-block btn-shine">Kirim Pesanan ke WhatsApp</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#" class="logo footer-logo">STREET<span>TREAD</span></a>
+        <p>Destinasi ritel kurasi sneaker autentik dan perlengkapan lari & basket performa tinggi di Indonesia.</p>
+      </div>
+      <div>
+        <h4>Kategori</h4>
+        <ul>
+          <li><a href="#catalog" data-filter-nav="Running">Running Shoes</a></li>
+          <li><a href="#catalog" data-filter-nav="Basketball">Basketball Shoes</a></li>
+          <li><a href="#catalog" data-filter-nav="Lifestyle">Air Max & Lifestyle</a></li>
+          <li><a href="#catalog" data-filter-nav="Outdoor">Nike ACG Trail</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Layanan Pelanggan</h4>
+        <ul>
+          <li>Panduan Ukuran (EU / US / CM)</li>
+          <li>Kebijakan Penukaran Size 7 Hari</li>
+          <li>Verifikasi Keaslian Produk</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 STREETTREAD Indonesia. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
