@@ -1,7 +1,19 @@
-# STREETTREAD — Nike Sneaker Store (2024–2026)
+# STREETTREAD — Nike Sneaker Storefront
 
-Website e-commerce statis siap jalan dengan 21 foto katalog Nike (`800x640` / `5:4`), latar belakang video di `section="herro"`, dan mode gelap/terang.
+A static e-commerce storefront featuring a 21-item Nike sneaker catalog (`800x640` / `5:4`), a hero video background, and dark/light mode support.
 
-## Cara Menjalankan
-1. Ekstrak file `streettread-store-v9.zip`.
-2. Buka folder `streettread-store-v9` lalu jalankan lewat **Live Server** di VS Code atau `npx serve .` (disarankan memakai web server lokal agar fitur video dan aset berjalan optimal).
+## Tech Stack
+- **HTML5**
+- **CSS3** (Dark & Light theme)
+- **JavaScript** (Interactive storefront & catalog)
+
+## Project Structure
+```text
+├── index.html
+├── css/
+├── js/
+└── assets/
+```
+
+## Getting Started
+Open the project folder and run it with a local web server (e.g., **VS Code Live Server** or `npx serve .`) so video backgrounds and local assets load properly.
